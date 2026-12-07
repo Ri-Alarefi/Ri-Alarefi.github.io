@@ -10,11 +10,6 @@ export const Hero = () => {
         <Topology />
       </div>
       <div className="wrap hero-inner">
-        <p className="hero-status">
-          <span className="live-dot" aria-hidden="true" />
-          <span>{t.hero.statusLabel}</span>
-          <code dir="ltr">{t.hero.statusValue}</code>
-        </p>
         <h1 id="hero-name" className="hero-name">
           {t.hero.name}
         </h1>

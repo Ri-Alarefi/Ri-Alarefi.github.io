@@ -30,8 +30,6 @@ export const en: Content = {
     lede: 'I help keep a four-branch company network secure and running, and I build the internal systems its teams rely on every day.',
     primary: 'See my work',
     secondary: 'Get in touch',
-    statusLabel: 'Preparing for',
-    statusValue: 'CCNA 200-301',
     location: 'Jeddah, Saudi Arabia',
     topologyAria: 'Abstract animation of four branch networks connected through one central security node'
   },
@@ -133,7 +131,7 @@ export const en: Content = {
       {
         title: 'Network simulation',
         tools: ['Cisco Packet Tracer', 'GNS3'],
-        body: 'Simulated and emulated networks where I practise the routing, switching and addressing topics covered in my CCNA 200-301 preparation.',
+        body: 'Simulated and emulated networks where I practise routing, switching and addressing.',
         status: 'Ongoing practice'
       },
       {
@@ -165,12 +163,6 @@ export const en: Content = {
   journey: {
     title: 'Experience and education',
     items: [
-      {
-        date: '2026 — Present',
-        title: 'Preparing for CCNA 200-301',
-        org: 'Cisco Networking Academy and Jeremy’s IT Lab',
-        body: 'Earned Cisco Networking Basics in March 2026 and now studying for the CCNA exam.'
-      },
       {
         date: 'Mar 2025 — Present',
         title: 'Administrative and Technical Coordinator',

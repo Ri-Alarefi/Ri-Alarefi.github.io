@@ -30,8 +30,6 @@ export type Content = {
     lede: string;
     primary: string;
     secondary: string;
-    statusLabel: string;
-    statusValue: string;
     location: string;
     topologyAria: string;
   };
