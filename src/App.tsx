@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { About } from './components/About';
 import { Certifications } from './components/Certifications';
 import { Contact } from './components/Contact';
@@ -20,6 +20,14 @@ const GlowCursor = lazy(() => import('./effects/GlowCursor'));
 export const App = () => {
   const { t } = useLang();
   const rich = useRichEffects();
+
+  // The page is drawn by script, so a link to a section (#about, #research…) has nothing to jump to
+  // when the browser first reads it. Jump once the sections exist.
+  useEffect(() => {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (!id) return;
+    requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ block: 'start', behavior: 'instant' }));
+  }, []);
 
   return (
     <>
