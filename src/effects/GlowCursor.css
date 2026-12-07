@@ -1,0 +1,24 @@
+/* From React Bits (https://reactbits.dev) — Copyright (c) 2026 David Haz — MIT + Commons Clause. See THIRD_PARTY_NOTICES.md */
+.glow-cursor {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.glow-cursor__canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  user-select: none;
+}
+
+.glow-cursor__content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}

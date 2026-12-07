@@ -1,0 +1,22 @@
+/* From React Bits (https://reactbits.dev) — Copyright (c) 2026 David Haz — MIT + Commons Clause. See THIRD_PARTY_NOTICES.md */
+.swarm-cursor {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.swarm-cursor-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.swarm-cursor-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
