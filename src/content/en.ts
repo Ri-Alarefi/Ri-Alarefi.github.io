@@ -166,7 +166,7 @@ export const en: Content = {
       {
         date: 'Mar 2025 — Present',
         title: 'Administrative and Technical Coordinator',
-        org: 'Al-Arefi Medical Services & Hospital Supplies, Sana’a, Yemen',
+        org: 'Al-Arefi Medical Services & Hospital Supplies, Sana’a',
         points: [
           'Help operate the network that links four branches, including the Sophos XG firewall, SSL VPN, MikroTik, switching, VMware ESXi 8 and Citrix, alongside a senior network engineer.',
           'Provide first- and second-level IT support: Windows setup, hardware, cabling, printers and CCTV.',
