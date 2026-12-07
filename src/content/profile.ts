@@ -5,7 +5,7 @@ export const profile = {
   email: 'r.scholarship.27@gmail.com',
   github: 'https://github.com/Ri-Alarefi',
   linkedin: 'https://www.linkedin.com/in/riad-al-arefi-4ab49428b',
-  photo: { webp: 'assets/riad-570.webp', jpg: 'assets/riad-570.jpg', small: 'assets/riad-480.webp', width: 570, height: 712 }
+  photo: { webp: 'assets/riad-portrait-1000.webp', jpg: 'assets/riad-portrait-1000.jpg', small: 'assets/riad-portrait-600.webp', width: 1000, height: 1329 }
 } as const;
 
 export type Cert = { title: string; issuer: string; year: number; month: number; cat: CertCategory; url?: string };

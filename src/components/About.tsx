@@ -9,7 +9,7 @@ export const About = () => {
         <figure className="portrait">
           <div className="portrait-frame">
             <picture>
-              <source type="image/webp" srcSet={`${profile.photo.small} 480w, ${profile.photo.webp} 570w`} sizes="(max-width: 760px) 80vw, 420px" />
+              <source type="image/webp" srcSet={`${profile.photo.small} 600w, ${profile.photo.webp} 1000w`} sizes="(max-width: 860px) 82vw, 480px" />
               <img src={profile.photo.jpg} width={profile.photo.width} height={profile.photo.height} alt={t.about.photoAlt} loading="lazy" decoding="async" />
             </picture>
           </div>

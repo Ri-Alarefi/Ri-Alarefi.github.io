@@ -618,7 +618,7 @@ html[dir='rtl'] .portrait::before {
   border-radius: 32px;
   border: 1px solid rgba(165, 234, 247, 0.16);
   box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.9);
-  aspect-ratio: 570 / 712;
+  aspect-ratio: 1000 / 1329;
   background: var(--deep);
 }
 
@@ -628,15 +628,6 @@ html[dir='rtl'] .portrait::before {
   object-fit: cover;
 }
 
-/* Only the lower edge is shaded so the photo settles into the page; the face is untouched. */
-.portrait-frame::after {
-  content: '';
-  position: absolute;
-  inset: auto 0 0;
-  height: 26%;
-  background: linear-gradient(to top, rgba(8, 11, 18, 0.55), transparent);
-  pointer-events: none;
-}
 
 .about-text h2 {
   font-size: clamp(30px, 3.6vw, 46px);
